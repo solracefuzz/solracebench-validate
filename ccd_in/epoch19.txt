@@ -1,0 +1,11 @@
+epoch19
+csGMK41xQr5UAiSaoMYQeUXZT4V6RvyQ9CwHTW59fBr
+11157t3sqMV725NVRLrVQbAu98Jjfk1uCKehJnXXQs
+[]
+{
+    slot: 0,
+    epoch_start_timestamp: 0,
+    epoch: 0,
+    leader_schedule_epoch: 0,
+    unix_timestamp: 0,
+}

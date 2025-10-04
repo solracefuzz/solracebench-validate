@@ -1,0 +1,7 @@
+{
+    slot: 100000,
+    epoch_start_timestamp: 0,
+    epoch: 0,
+    leader_schedule_epoch: 1,
+    unix_timestamp: 1638316800,
+}

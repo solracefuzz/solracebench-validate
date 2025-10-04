@@ -1,0 +1,2 @@
+Success
+Account { lamports: 1000000000, data.len: 48, owner: ccdrffnha6dB7JCmiM4XHfBVbGiYoCsfDnphQXwGJW1, executable: false, rent_epoch: 18446744073709551615, data: c800000000000000c8000000000000000000000190707bc3ef25bdc98ed75cb70d61c8b106dc248d8ef61e1d1db1ca40 }

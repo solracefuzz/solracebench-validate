@@ -1,0 +1,11 @@
+ccd28
+csGMK41xQr5UAiSaoMYQeUXZT4V6RvyQ9CwHTW59fBr
+SysvarC1ock11111111111111111111111111111111
+[1, 0, 0, 0, 0, 0, 0, 0]
+{
+    slot: 0,
+    epoch_start_timestamp: 0,
+    epoch: 0,
+    leader_schedule_epoch: 0,
+    unix_timestamp: 42,
+}
